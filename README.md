@@ -6,8 +6,8 @@ Looking for a 4-month machine learning or data internship starting May 2027.
 
 ## Featured projects
 
-- [MedTrain AI](https://github.com/Aymane7236/medtrain): medical imaging training platform with an automated ETL pipeline (Celery, MinIO) and Hugging Face vision models for pneumonia and melanoma classification, explained with Grad-CAM.
-- [cargo-tracker-devops](https://github.com/Aymane7236/cargo-tracker-devops): team CI pipeline with Jenkins, JaCoCo and SonarQube.
+- [MedTrain AI](https://github.com/aymane-eddaoudi/medtrain): medical imaging training platform with an automated ETL pipeline (Celery, MinIO) and Hugging Face vision models for pneumonia and melanoma classification, explained with Grad-CAM.
+- [cargo-tracker-devops](https://github.com/aymane-eddaoudi/cargo-tracker-devops): team CI pipeline with Jenkins, JaCoCo and SonarQube.
 
 ## Other work (code not public)
 
