@@ -1,16 +1,20 @@
-## Hi there 👋
+# Mohamed Aymane Eddaoudi
 
-<!--
-**Aymane7236/Aymane7236** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. student in Computer Science at Université de Sherbrooke, in a double degree with ENSIAS (Data and Software Science). I focus on machine learning and data pipelines.
 
-Here are some ideas to get you started:
+Looking for a 4-month machine learning or data internship starting May 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- [MedTrain AI](https://github.com/Aymane7236/medtrain): medical imaging training platform with an automated ETL pipeline (Celery, MinIO) and Hugging Face vision models for pneumonia and melanoma classification, explained with Grad-CAM.
+- [cargo-tracker-devops](https://github.com/Aymane7236/cargo-tracker-devops): team CI pipeline with Jenkins, JaCoCo and SonarQube.
+
+## Other work (code not public)
+
+- RAG conversational assistant during my internship at Willowcy: document ingestion, embeddings, vector search, Streamlit interface and answer quality metrics.
+- NYC taxi demand forecasting with SARIMA, Holt-Winters, XGBoost, LSTM and GRU (5.8% mean error with XGBoost), plus anomaly detection.
+- Big Data pipeline on GitHub events: Kafka, PySpark, MinIO, Spark MLlib and Airflow in Docker.
+
+**Tools:** Python, SQL, PyTorch, scikit-learn, XGBoost, Hugging Face, pandas, Spark, Kafka, Airflow, Docker, Git
+
+[LinkedIn](https://www.linkedin.com/in/aymane-eddaoudi)
